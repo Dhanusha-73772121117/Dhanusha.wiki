@@ -13,7 +13,12 @@
 
 **Q2: Git + GitHub **
       1.Install Git in the Ubuntu VM and take the screenshot of git version that you have installed. 
+
+![image](https://github.com/Dhanusha-73772121117/Dhanusha/assets/153052755/7ade03f6-b2a8-448d-ac7e-42ee8183ece1)
+
       2.Create GitHub account with personal mail ID. 
+
+
       3.Create a remote repo in Github account with the name as register_number. 
       4.Create a file with in the format register_number.txt: 
              a.	Name:
