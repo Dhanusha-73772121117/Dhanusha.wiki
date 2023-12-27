@@ -3,7 +3,14 @@
 
       1.Download and install Virtual Box 
       2.Download the Ubuntu VM from osboxes.org (https://www.osboxes.org/) 
+
+![image](https://github.com/Dhanusha-73772121117/Dhanusha/assets/153052755/98abc8f0-9373-43bc-bff5-ccb17cafd6f4)
+
+ 
       3.Import the Ubuntu VM in the virtual box by creating a new VM 
+
+![image](https://github.com/Dhanusha-73772121117/Dhanusha/assets/153052755/f433ca80-81a1-4812-bfc9-ebd16ce4600d)
+
 **Q2: Git + GitHub **
       1.Install Git in the Ubuntu VM and take the screenshot of git version that you have installed. 
       2.Create GitHub account with personal mail ID. 
